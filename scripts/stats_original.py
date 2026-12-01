@@ -27,7 +27,7 @@ from statsmodels.stats.multitest import multipletests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fig2CE_points as P            # noqa: E402
 import fig2D_panel as D2             # noqa: E402
-import figS1_lmm as S1               # noqa: E402
+import figS1_table as S1               # noqa: E402
 from ach import reversal_panels as rp  # noqa: E402
 from ach.io import load_data_pkl     # noqa: E402
 from ach.paths import DATA_CORRECTED_PKL, RESULTS_DIR  # noqa: E402

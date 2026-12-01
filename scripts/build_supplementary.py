@@ -1,9 +1,9 @@
 """Arma las figuras suplementarias S1–S3 de la versión de envío (datos corregidos, AQ_7 duplicada incluida).
 
-S1: scripts/figS1_lmm.py (estadística) + trazos y barras con media ± SEM entre animales.
+S1: scripts/stats_original.py (estadística) + trazos y barras con media ± SEM entre animales.
 S2: funciones de la celda 16 de Fig2_A2a_Reversa (get_ach_session, get_RI_session, compute_dRI, corr_raw), las mismas
     de las Figs. 2F/3F; BH entre los 8 paneles de cada fila.
-S3: scripts/figS4_lmm.py (A2a vs D1 por sesión, BH entre 48) + medias por animal con ach.reversal_panels.
+S3: scripts/stats_original.py (A2a vs D1 por sesión, Mann–Whitney entre ensayos, sin corrección) + medias por animal con ach.reversal_panels.
 Salida: results/figures/figS/FigS1–S3.png/.pdf. Uso: python scripts/build_supplementary.py [s1] [s2] [s3]
 """
 import json
@@ -37,7 +37,7 @@ NAMES = {"Stim1": "Big", "Stim2": "Small", "Stim3": "None", "Stim4": "Puff"}
 
 
 def s1(Data):
-    import figS1_lmm as S
+    import figS1_table as S
     # 2026-12-01: estadística del código original (scripts/stats_original.py). Trazos: regresión sobre el valor en cada
     # punto (BH, sin aislados; q = 0 en los puntos marcados); barras: Mann–Whitney A2a vs D1 entre ensayos, sin corrección.
     P = pd.read_csv(DC / "orig_S1_puntos.csv")
