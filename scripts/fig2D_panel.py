@@ -1,7 +1,7 @@
 """Panel 2D (antigua 1H): señal en las ventanas CS y US por estímulo y genotipo.
 
 Barras = media ± SEM entre ensayos. Estadística de scripts/stats_original.py (results/data_checks/orig_2D_*.csv);
-ver main_orig. Mismos ensayos que la libreta (AQ ≥ 6, AQ_7 duplicada incluida, línea base −2 a −1.5 s).
+ver main_orig. Mismos ensayos que la libreta (AQ ≥ 6, línea base −2 a −1.5 s).
 Salida: results/figures/fig1/panel_H_v5.png
 """
 import warnings

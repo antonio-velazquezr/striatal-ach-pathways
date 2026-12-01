@@ -19,7 +19,7 @@ from ach.latent_cause import DUPLICATE_SESSIONS
 from ach.paths import DATA_CORRECTED_PKL, RESULTS_DIR
 
 OUT = RESULTS_DIR / "data_checks"
-# --con-duplicado: deja la AQ_7 de 8912/8915 (copia de AQ_6), como en las figuras; salidas con sufijo _condup
+# --con-duplicado: sin efecto desde 2026-12-01 (Data_corregido.pkl ya no trae la copia); antes dejaba la AQ_7 de 8912/8915, como en las figuras; salidas con sufijo _condup
 DEDUP = "--con-duplicado" not in sys.argv
 SUF = "" if DEDUP else "_condup"
 A2A = ["8068", "8912", "8914", "8915", "8619", "8620"]

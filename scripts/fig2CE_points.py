@@ -6,7 +6,7 @@
    clusters en el tiempo (Maris y Oostenveld, 2007) sobre las medias por animal, 0 a 4 s: t de Student por punto, umbral
    |t| > t(0.975, 10), masa del cluster = suma de t; nula exacta con las 924 asignaciones de 6 + 6 animales a genotipo
    (máximo de la masa por permutación, corrige entre puntos).
-Mismos ensayos que los paneles (AQ ≥ 6, AQ_7 duplicada incluida, trazos aligned_* tal como se grafican).
+Mismos ensayos que los paneles (AQ ≥ 6, trazos aligned_* tal como se grafican).
 Salidas: results/data_checks/fig2C_tonos_puntos.csv, fig2E_clusters.csv; paneles results/figures/fig1/panel_G_*_v5.png,
 panel_I_v5.png.
 """

@@ -1,4 +1,4 @@
-"""Arma las figuras suplementarias S1–S3 de la versión de envío (datos corregidos, AQ_7 duplicada incluida).
+"""Arma las figuras suplementarias S1–S3 de la versión de envío (datos corregidos).
 
 S1: scripts/stats_original.py (estadística) + trazos y barras con media ± SEM entre animales.
 S2: funciones de la celda 16 de Fig2_A2a_Reversa (get_ach_session, get_RI_session, compute_dRI, corr_raw), las mismas
@@ -158,7 +158,7 @@ def s3(Data):
 def s_cos(Data):
     """Supl. 2 (vuelve el 2026-12-01, decisión de los autores): similitud coseno entre trazos de ensayos individuales,
     con el código original (celdas 32–33 del cuaderno de Colab): resultado −1 a 2 s, z con −1 a 0 s del resultado,
-    AQ >= 6 (AQ_7 duplicada incluida, como en las figuras); todos los pares dentro de A2a, dentro de D1 y entre genotipos;
+    AQ >= 6; todos los pares dentro de A2a, dentro de D1 y entre genotipos;
     Mann–Whitney unilateral dentro > entre. Barras: media ± SEM entre pares. Escribe results/data_checks/orig_S2_coseno.csv."""
     from scipy.stats import mannwhitneyu
     T = np.linspace(-2, 4, 90) - 2.0

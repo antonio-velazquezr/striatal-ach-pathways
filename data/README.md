@@ -11,7 +11,8 @@ data/
 │   └── opto/          *.mat
 └── processed/
     ├── Data.pkl              processed data (NumPy 2.x pickle)
-    └── Data_corregido.pkl    Data.pkl with corrected tone labels (scripts/make_corrected_data.py)
+    └── Data_corregido.pkl    Data.pkl with corrected tone labels and without two
+                              duplicated session files (scripts/make_corrected_data.py)
 ```
 
 Phases: `AQ` acquisition, `UP` update (reversal).

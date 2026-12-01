@@ -1,7 +1,6 @@
 """Supl. 1: tabla de ensayos (señal alineada al CS y al resultado, adquisición).
 
-Mismos ensayos y normalización que la libreta (Fig1_Adquisicion, celdas 26, 32 y 34): AQ >= 6, AQ_7 duplicada de
-8912/8915 incluida como en las figuras; z por ensayo con línea base −1 a 0 s del evento (CS o resultado).
+Mismos ensayos y normalización que la libreta (Fig1_Adquisicion, celdas 26, 32 y 34): AQ >= 6; z por ensayo con línea base −1 a 0 s del evento (CS o resultado).
 La usan stats_original.py y build_supplementary.py.
 """
 

@@ -22,7 +22,7 @@ Instituto de Fisiología Celular, Universidad Nacional Autónoma de México.
 
 ```
 src/ach/        Python package: paths, readers, tone-label audit, plotting and statistics helpers
-scripts/        statistics and figure panels used in the manuscript
+scripts/        data correction, statistics and figure panels
 notebooks/      one notebook per figure (outputs stripped; run them to regenerate panels)
 environment.yml conda environment
 pyproject.toml  installs src/ach as an editable package
@@ -33,7 +33,7 @@ Main entry points:
 | Step | Code |
 |---|---|
 | Raw files → processed data | `notebooks/00_Preprocesamiento.ipynb` |
-| Correct tone labels in reversal sessions | `scripts/make_corrected_data.py` (audit: `scripts/audit_trial_labels.py`) |
+| Correct tone labels in 8 reversal sessions and remove two duplicated session files | `scripts/make_corrected_data.py` (audit: `scripts/audit_trial_labels.py`) |
 | Figure 1 (behavior), Figure 2 (acquisition signal), Figure S1–S2 | `notebooks/Fig1_Adquisicion.ipynb`, `scripts/fig2CE_points.py`, `scripts/fig2D_panel.py`, `scripts/build_supplementary.py` |
 | Figures 3–4 (reversal, A2a and D1) | `notebooks/Fig2_A2a_Reversa.ipynb`, `notebooks/Fig3_D1_Reversa.ipynb`, `scripts/fig34D_panel.py` |
 | Figure 5 (optogenetics) | `notebooks/Fig4_Optogenetica.ipynb` |
@@ -42,7 +42,9 @@ Main entry points:
 | Figure assembly | `scripts/build_figs_v5.py` (needs the task schematics, not included) |
 
 Notebook and script names follow the numbering of an earlier draft (e.g. `Fig2_A2a_Reversa` builds the A2a reversal
-figure, Figure 3 in the manuscript). Comments in the code are in Spanish.
+figure, Figure 3 in the manuscript). Comments in the code are in Spanish. Some files and notebook cells also contain
+exploratory or alternative analyses that are not reported in the manuscript; the reported statistics are the ones
+listed in the table above.
 
 ## Installation
 
