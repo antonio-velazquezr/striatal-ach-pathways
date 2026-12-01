@@ -1,0 +1,22 @@
+# datos y resultados (no se versionan)
+data/*
+!data/README.md
+results/
+docs/
+*.pkl
+*.mat
+*.h5
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+build/
+dist/
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

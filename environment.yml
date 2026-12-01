@@ -1,0 +1,26 @@
+# Entorno local del proyecto Acetylcholine (reemplaza a Google Colab)
+# Crear:     conda env create -f environment.yml
+# Activar:   conda activate acetylcholine
+# Actualizar: conda env update -f environment.yml --prune
+name: acetylcholine
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=2.0        # Data.pkl fue guardado con NumPy 2.x en Colab
+  - libblas=*=*openblas  # MKL falla (0xc06d007f) si el kernel se lanza sin `conda activate`
+  - pandas
+  - scipy
+  - statsmodels
+  - scikit-learn      # variance partitioning, similitud coseno (libreta principal)
+  - matplotlib
+  - seaborn
+  - h5py              # por si algún .mat es v7.3
+  - openpyxl          # Fluorescence.xlsx
+  - jupyterlab
+  - ipykernel
+  - ipympl
+  - tqdm
+  - pip
+  - pip:
+      - -e .          # instala src/ach en modo editable
